@@ -19,10 +19,10 @@ const Footer = () => {
           {/* Company Info */}
           <div className="md:col-span-2">
             <h3 className="text-xl font-bold text-primary mb-4" data-testid="text-footer-company-name">
-              Prajapati IT Solutions
+              QuantumEdge Technologies
             </h3>
             <p className="text-muted-foreground mb-4 max-w-md" data-testid="text-footer-company-description">
-              Innovating ideas and building solutions that transform businesses through cutting-edge technology and exceptional service.
+              Founded by Sandeep Prajapati, innovating ideas and building solutions that transform businesses through cutting-edge technology and exceptional service.
             </p>
             <div className="flex gap-2">
               <Button
@@ -99,8 +99,8 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4" data-testid="text-footer-contact-title">Contact</h4>
             <div className="space-y-2 text-muted-foreground text-sm">
-              <p data-testid="text-footer-email">info@prajapatitsolutions.com</p>
-              <p data-testid="text-footer-phone">+91 98765 43210</p>
+              <p data-testid="text-footer-email">info@quantumedgetech.com</p>
+              <p data-testid="text-footer-phone">+91 9315181430</p>
               <p data-testid="text-footer-address">
                 123 Tech Park<br />
                 Mumbai, India 400001
@@ -113,7 +113,7 @@ const Footer = () => {
 
         <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground" data-testid="text-footer-copyright">
-            © 2024 Prajapati IT Solutions. All rights reserved.
+            © 2024 QuantumEdge Technologies. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm">
             <button

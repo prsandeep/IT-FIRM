@@ -9,25 +9,18 @@ const About = () => {
   // todo: remove mock functionality - replace with real team data
   const teamMembers = [
     {
-      name: "Raj Prajapati",
+      name: "Sandeep Prajapati",
       role: "Founder & Lead Developer",
       image: maleEngineerImage,
-      bio: "Full-stack developer with 8+ years of experience in building scalable web applications and leading development teams.",
+      bio: "Visionary founder and full-stack developer with extensive experience in building scalable web applications and leading development teams.",
       skills: ["React", "Node.js", "AWS", "Python", "TypeScript"]
     },
     {
-      name: "Priya Sharma",
-      role: "Senior Frontend Developer",
+      name: "Sanyam Jain",
+      role: "Data Analyst & Business Intelligence",
       image: femaleEngineerImage,
-      bio: "UI/UX specialist and frontend developer passionate about creating beautiful, user-friendly interfaces that deliver exceptional experiences.",
-      skills: ["React", "Vue.js", "UI/UX", "TypeScript", "Figma"]
-    },
-    {
-      name: "Arjun Kumar",
-      role: "DevOps Engineer",
-      image: maleEngineerImage,
-      bio: "Cloud infrastructure expert specializing in automated deployments, scalable architectures, and DevOps best practices.",
-      skills: ["AWS", "Docker", "Kubernetes", "CI/CD", "Terraform"]
+      bio: "Data analysis expert specializing in business intelligence, data visualization, and deriving actionable insights from complex datasets.",
+      skills: ["Python", "SQL", "Power BI", "Tableau", "Machine Learning"]
     }
   ];
 
@@ -66,10 +59,10 @@ const About = () => {
         {/* About Section */}
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4" data-testid="text-about-title">
-            About Prajapati IT Solutions
+            About QuantumEdge Technologies
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto" data-testid="text-about-description">
-            Founded with a vision to bridge the gap between innovative technology and practical business solutions, 
+            Founded by Sandeep Prajapati with a vision to bridge the gap between innovative technology and practical business solutions, 
             we are a team of passionate developers and engineers committed to delivering exceptional digital experiences.
           </p>
         </div>

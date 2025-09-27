@@ -40,12 +40,12 @@ const Contact = () => {
     {
       icon: <Phone className="h-5 w-5 text-primary" />,
       title: "Phone",
-      details: ["+91 98765 43210", "+91 98765 43211"]
+      details: ["+91 9315181430", "+91 7678630252"]
     },
     {
       icon: <Mail className="h-5 w-5 text-primary" />,
       title: "Email",
-      details: ["info@prajapatitsolutions.com", "support@prajapatitsolutions.com"]
+      details: ["info@quantumedgetech.com", "support@quantumedgetech.com"]
     },
     {
       icon: <Clock className="h-5 w-5 text-primary" />,
